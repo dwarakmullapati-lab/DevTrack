@@ -167,6 +167,87 @@ Example status update request:
 
 ### 5. MongoDB Database
 ![MongoDB Records](screenshots/mongodb.png)
+# AI-Assisted Development Experience – Code0
+
+During the development of DevTrack, I used Code0 as an AI development assistant to help build, improve, debug, and test different parts of the MERN stack application.
+
+I reviewed the generated changes, ran the application, and independently verified important functionality.
+
+## 1. Backend API Development and Debugging
+
+**How Code0 helped:**
+- Helped develop and debug Express.js backend APIs.
+- Assisted with MongoDB connection and Mongoose integration.
+- Helped implement CRUD operations (Create, Read, Update, Delete) for bug records.
+
+**Independent Verification:**
+- Started the backend server locally.
+- Checked the API endpoints.
+- Tested adding, viewing, updating, and deleting bug records.
+- Verified that bug records were stored in MongoDB.
+
+**Final Outcome:**
+Successfully implemented backend APIs connected to MongoDB for managing bug reports.
+
+## 2. Input Validation and Error Handling
+
+**How Code0 helped:**
+- Improved validation for bug titles and descriptions.
+- Added validation for priority, category, and status fields.
+- Improved error handling for invalid IDs and missing records.
+- Helped return appropriate HTTP status codes.
+
+**Independent Verification:**
+- Reviewed the validation logic.
+- Checked backend syntax.
+- Tested normal bug-report submission and CRUD operations.
+
+**Final Outcome:**
+The backend became more reliable and handles invalid input and common API errors more effectively.
+
+## 3. Security Improvements
+
+**How Code0 helped:**
+- Improved CORS configuration.
+- Added environment-variable protection through `.gitignore`.
+- Helped create a safe `.env.example` file.
+- Improved database startup and error handling.
+
+**Independent Verification:**
+- Checked that environment files were excluded from Git.
+- Verified that the backend started successfully.
+- Checked CORS behavior for an unapproved origin.
+
+**Final Outcome:**
+Improved basic application security, configuration management, and backend error handling.
+
+## 4. Frontend Dashboard Redesign
+
+**How Code0 helped:**
+- Redesigned the dashboard with a modern dark theme.
+- Added four dashboard statistics cards.
+- Improved the bug-reporting form.
+- Added a searchable and filterable bug table.
+- Added colored priority and status badges.
+- Improved the overall layout and user experience.
+
+**Independent Verification:**
+- Ran the frontend application.
+- Viewed the redesigned dashboard in the browser.
+- Checked the bug-reporting interface and displayed bug records.
+- Captured screenshots of the completed frontend.
+- Confirmed that the production frontend build completed successfully.
+
+**Final Outcome:**
+Created a modern and user-friendly dashboard while retaining the existing backend API integration.
+
+## Conclusion
+
+Code0 helped speed up development, identify issues, improve code quality, and redesign the frontend.
+
+I independently reviewed the changes, ran the application, tested important functionality, and documented the completed work.
+
+The final outcome was DevTrack, a MERN stack Smart Bug Reporting and Tracking Platform using MongoDB, Express.js, React.js, and Node.js.
 
 ## Future Enhancements
 
