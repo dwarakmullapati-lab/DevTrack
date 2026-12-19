@@ -249,6 +249,7 @@ I independently reviewed the changes, ran the application, tested important func
 The final outcome was DevTrack, a MERN stack Smart Bug Reporting and Tracking Platform using MongoDB, Express.js, React.js, and Node.js.
 ## Known Limitations
 
+- MongoDB Atlas connectivity is currently experiencing an issue.
 - Authentication and authorization are not implemented.
 - Automated backend test cases are not yet included.
 - The application is currently configured for local development.
@@ -256,12 +257,11 @@ The final outcome was DevTrack, a MERN stack Smart Bug Reporting and Tracking Pl
 
 ## Testing Summary
 
-- Tested bug creation and retrieval.
-- Tested bug status updates.
-- Tested bug deletion.
-- Verified MongoDB data persistence.
-- Checked backend syntax.
 - Successfully completed the frontend production build.
+- Checked backend JavaScript syntax using Node.js.
+- Implemented and reviewed CRUD API endpoints.
+- Tested frontend dashboard rendering and bug-reporting interface.
+- MongoDB Atlas connectivity remains unresolved, so current database operations could not be fully verified.
 
 ## Future Enhancements
 
