@@ -151,6 +151,22 @@ Example status update request:
   "status": "Resolved"
 }
 ```
+## 📸 Project Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Report a Bug
+![Report Bug](screenshots/reportbugpage.png)
+
+### 3. Recent Bug Records
+![Recent Bugs](screenshots/recentbugs.png)
+
+### 4. Bug Status Management
+![Bug Status](screenshots/bugstatus.png)
+
+### 5. MongoDB Database
+![MongoDB Records](screenshots/mongodb.png)
 
 ## Future Enhancements
 
