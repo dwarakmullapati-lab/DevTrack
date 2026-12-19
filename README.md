@@ -167,7 +167,6 @@ Example status update request:
 
 ### 5. MongoDB Database
 ![MongoDB Records](screenshots/mongodb.png)
-# AI-Assisted Development Experience – Code0
 
 During the development of DevTrack, I used Code0 as an AI development assistant to help build, improve, debug, and test different parts of the MERN stack application.
 
@@ -248,7 +247,29 @@ Code0 helped speed up development, identify issues, improve code quality, and re
 I independently reviewed the changes, ran the application, tested important functionality, and documented the completed work.
 
 The final outcome was DevTrack, a MERN stack Smart Bug Reporting and Tracking Platform using MongoDB, Express.js, React.js, and Node.js.
+## Known Limitations
+
+- Authentication and authorization are not implemented.
+- Automated backend test cases are not yet included.
+- The application is currently configured for local development.
+- Production deployment requires additional security configuration.
+
+## Testing Summary
+
+- Tested bug creation and retrieval.
+- Tested bug status updates.
+- Tested bug deletion.
+- Verified MongoDB data persistence.
+- Checked backend syntax.
+- Successfully completed the frontend production build.
 
 ## Future Enhancements
 
-Possible future improvements include search and filtering, pagination, authentication and authorization, user assignment, comments and activity history, attachments, notifications, automated tests, and deployment configuration. These are not described as existing features.
+- User authentication and authorization.
+- Pagination for large bug lists.
+- Assign bugs to developers.
+- Comments and activity history.
+- File attachments.
+- Email notifications.
+- Automated backend and frontend tests.
+- Production deployment.
