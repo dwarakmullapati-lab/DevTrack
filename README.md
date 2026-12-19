@@ -151,7 +151,7 @@ Example status update request:
   "status": "Resolved"
 }
 ```
-## 📸 Project Screenshots
+## Project Screenshots
 
 ### 1. Dashboard
 ![Dashboard](screenshots/dashboard.png)
