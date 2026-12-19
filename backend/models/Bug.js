@@ -28,6 +28,8 @@ const bugSchema = new mongoose.Schema({
         default: "Open",
         enum: ["Open", "In Progress", "Resolved"]
     }
+}, {
+    timestamps: true
 });
 
 module.exports = mongoose.model("Bug", bugSchema);

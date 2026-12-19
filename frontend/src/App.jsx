@@ -39,6 +39,7 @@ function App() {
   const [showForm, setShowForm] = useState(false)
   const [bugs, setBugs] = useState([])
   const [error, setError] = useState('')
+  const [systemStatus, setSystemStatus] = useState('Checking...')
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState('All categories')
 
@@ -50,6 +51,7 @@ function App() {
         setBugs(await response.json())
       } catch {
         setError('Could not connect to backend.')
+        setSystemStatus('Connection unavailable')
       }
     }
 
@@ -63,7 +65,10 @@ function App() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(newBug),
       })
-      if (!response.ok) throw new Error('Failed to add bug')
+      if (!response.ok) throw new Error('Failed to fetch bugs')
+
+      setBugs(await response.json())
+      setSystemStatus('System operational')
 
       const savedBug = await response.json()
       setBugs((previous) => [...previous, savedBug])
@@ -166,8 +171,10 @@ function App() {
         <header className="topbar">
           <div className="breadcrumbs"><span>Workspace</span><span className="crumb-slash">/</span><strong>Overview</strong></div>
           <div className="topbar-right">
-            <span className="live-indicator"><span /> System operational</span>
-            <div className="topbar-avatar" aria-label="DevTrack Member">DM</div>
+            <span className="live-indicator">
+              <span />
+              {systemStatus}
+            </span>            <div className="topbar-avatar" aria-label="DevTrack Member">DM</div>
           </div>
         </header>
 
